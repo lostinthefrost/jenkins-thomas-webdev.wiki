@@ -1,0 +1,1 @@
+I'm Tommy Jenkins. I am an undergraduate Computer Science senior. I have some experience using AngularJS, but more experience using ReactJS to build web applications on my two coops.
